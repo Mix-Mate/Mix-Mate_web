@@ -9,9 +9,9 @@
 운영자는 모임의 진행을 관리하고, 참가자는 자신의 조와 다음 활동을 확인하며 자연스럽게 어울릴 수 있습니다.  
  <br/>
 
-현재 학생들을 상대로 실사용 운영중입니다.
+학생들을 대상으로 실제 운영했으며, 현재는 서비스를 종료했습니다.
 
-실사용 운영 및 유지보수 : 2026.09.05 ~  
+실사용 운영 및 유지보수 : 2026.09.05 ~ 2026.12.21
 
 ![Next.js](https://img.shields.io/badge/Next.js-16.2.11-000000?logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-19.2.4-61DAFB?logo=react&logoColor=000000)
